@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
-2:T4f56,
+2:T4d6f,
     <!-- Inhaltsverzeichnis -->
     <div class="toc">
     <div class="toc-title">Inhalt</div>
@@ -12,7 +12,7 @@
     <li><a href="#ki-agent">Einsatz eines KI-Agenten</a></li>
     <li><a href="#workflow">Automatisierter Workflow (n8n)</a></li>
     <li><a href="#speicherung">Datenspeicherung &amp; Löschung</a></li>
-    <li><a href="#rechner">Potenzial-Rechner</a></li>
+    <li><a href="#demos">Interaktive Demos</a></li>
     <li><a href="#empfaenger">Empfänger &amp; Auftragsverarbeiter</a></li>
     <li><a href="#rechte">Ihre Rechte</a></li>
     <li><a href="#beschwerde">Beschwerderecht</a></li>
@@ -26,7 +26,6 @@
     <p>
     Rajeevan Rasaratnam<br>
     Einzelunternehmen, tätig unter der Marke NEXRAI<br>
-    Auf dem Toren 29<br>
     44388 Dortmund<br>
     Deutschland<br><br>
     E-Mail: <a href="mailto:info@nexrai.de">info@nexrai.de</a>
@@ -55,7 +54,7 @@
     <!-- 3. Schriftarten -->
     <section id="schriftarten">
     <h2>3. Schriftarten (lokal gehostet)</h2>
-    <p>Diese Website verwendet die Schriftarten <strong>Inter</strong> und <strong>Instrument Serif</strong>, die Seite des Potenzial-Rechners zusätzlich <strong>DM Sans</strong> und <strong>Oxanium</strong>. Alle Schriftdateien werden <strong>lokal auf unserem eigenen Server</strong> (Hetzner, Deutschland) gehostet und ausgeliefert.</p>
+    <p>Diese Website verwendet die Schriftarten <strong>Inter</strong>, <strong>Oxanium</strong>, <strong>Instrument Serif</strong> und <strong>DM Sans</strong>. Alle Schriftdateien werden <strong>lokal auf unserem eigenen Server</strong> (Hetzner, Deutschland) gehostet und ausgeliefert.</p>
     <p>Es findet kein Aufruf externer Server statt. Insbesondere werden keine Verbindungen zu Google-Servern hergestellt. Es werden dabei keine personenbezogenen Daten an Dritte übermittelt.</p>
     <div class="info">Anders als bei extern eingebundenen Google Fonts wird Ihre IP-Adresse nicht an Google übertragen.</div>
     </section>
@@ -64,9 +63,8 @@
     <h2>4. Cookies &amp; lokale Speicherung</h2>
     <p><strong>Diese Website setzt keine Cookies.</strong></p>
     <p>Wir verwenden weder technisch notwendige noch optionale Cookies.</p>
-    <p><strong>Einzige Speicherung auf Ihrem Endgerät:</strong> Wenn Sie über den Schalter zwischen hellem und dunklem Design wechseln, speichert Ihr Browser diese Auswahl im lokalen Speicher (Local Storage, Eintrag <code>nexrai-theme</code>), damit sie beim nächsten Besuch erhalten bleibt. Der Eintrag enthält ausschließlich den Wert „hell“ oder „dunkel“, enthält keine personenbezogenen Daten und wird nicht an uns übertragen. Sie können ihn jederzeit in den Einstellungen Ihres Browsers löschen.</p>
-    <p><strong>Rechtsgrundlage:</strong> § 25 Abs. 2 Nr. 2 TDDDG (von Ihnen ausdrücklich gewünschte Einstellung); die weitere Verarbeitung beruht auf Art. 6 Abs. 1 lit. f DSGVO.</p>
-    <p>Da nur diese von Ihnen gewählte Einstellung gespeichert wird, zeigen wir Ihnen keinen Cookie-Banner.</p>
+    <p>Wir speichern auch sonst keine Informationen auf Ihrem Endgerät und greifen nicht auf dort gespeicherte Informationen zu (kein Local Storage, kein Session Storage).</p>
+    <p>Da keine Speicherung auf Ihrem Endgerät stattfindet, zeigen wir Ihnen keinen Cookie-Banner.</p>
     <p>Wir setzen keine Analyse-, Tracking- oder Marketing-Technologien ein. Es findet keine Reichweitenmessung, kein Profiling und keine Weitergabe von Nutzungsdaten an Werbepartner statt.</p>
     <div class="info">Der einzige Zeitpunkt, zu dem wir personenbezogene Daten von Ihnen erhalten, ist das aktive Absenden des Kontaktformulars (siehe Abschnitt 5).</div>
     </section>
@@ -74,7 +72,7 @@
     <section id="kontaktformular">
     <h2>5. Kontaktformular</h2>
     <p>Auf unserer Website bieten wir ein Kontaktformular an. Wenn Sie dieses nutzen, erheben wir folgende personenbezogene Daten:</p>
-    <table>
+    <div class="tabelle"><table>
     <thead><tr><th>Feld</th><th>Pflichtfeld</th><th>Zweck</th></tr></thead>
     <tbody>
     <tr><td>Vorname</td><td>Ja</td><td>Persönliche Ansprache</td></tr>
@@ -87,7 +85,7 @@
     <tr><td>Kurzbeschreibung</td><td>Nein</td><td>Beschreibung des Anliegens</td></tr>
     <tr><td>Wunsch, nach der ersten Antwort mit einem Menschen zu sprechen</td><td>Nein</td><td>Weiterleitung an eine Person</td></tr>
     </tbody>
-    </table>
+    </table></div>
     <p><strong>Nicht erhoben</strong> werden: IP-Adresse, Browserinformationen, Gerätedaten oder sonstige technische Metadaten aus dem Formular.</p>
     <h3>Einwilligung</h3>
     <p>Das Absenden des Formulars setzt das aktive Ankreuzen einer Einwilligungs-Checkbox voraus. Mit dieser Checkbox willigen Sie in die Verarbeitung der oben genannten Daten zur Bearbeitung Ihrer Anfrage ein, <strong>einschließlich der automatisierten Bearbeitung und Beantwortung durch unser KI-Agenten-System</strong> (siehe Abschnitt 6).</p>
@@ -135,23 +133,23 @@
     <h2>8. Datenspeicherung &amp; Löschung</h2>
     <p>Ihre Anfragedaten werden in einer internen, strukturierten Datenbank auf unserem Hetzner-Server gespeichert. Die Speicherung dient ausschließlich der Bearbeitung Ihrer Anfrage sowie der Nachvollziehbarkeit unserer Datenschutzpflichten.</p>
     <h3>Speicherdauer</h3>
-    <table>
+    <div class="tabelle"><table>
     <thead><tr><th>Situation</th><th>Speicherdauer</th></tr></thead>
     <tbody>
     <tr><td>Anfrage ohne nachfolgendes Vertragsverhältnis</td><td>180 Tage ab Eingang der Anfrage</td></tr>
     <tr><td>Anfrage mit nachfolgendem Vertrag</td><td>10 Jahre (handels- und steuerrechtliche Aufbewahrungspflicht gem. §§ 147 AO, 257 HGB)</td></tr>
     <tr><td>Widerruf der Einwilligung</td><td>Unverzügliche Löschung (soweit keine gesetzliche Pflicht entgegensteht)</td></tr>
     </tbody>
-    </table>
+    </table></div>
     <h3>Löschprozess</h3>
     <p>Wir betreiben einen monatlich automatisch ausgeführten Workflow, der uns über Einträge informiert, deren Aufbewahrungsfrist abgelaufen ist. Die tatsächliche Löschung erfolgt durch uns manuell, um Fehler zu vermeiden. Dabei löschen wir auch die Auszüge Ihrer Anfrage in unseren internen Protokollen. Wird aus Ihrer Anfrage ein Vertrag, gilt die oben genannte gesetzliche Aufbewahrungsfrist.</p>
     <p>Sie können jederzeit formlos unter <a href="mailto:info@nexrai.de">info@nexrai.de</a> die sofortige Löschung verlangen.</p>
     </section>
-    <!-- 8. Potenzial-Rechner -->
-    <section id="rechner">
-    <h2>9. Potenzial-Rechner</h2>
-    <p>Auf unserer Website befindet sich ein interaktiver Potenzial-Rechner. Dieser berechnet eine Schätzung Ihres möglichen KI-Automatisierungspotenzials auf Basis Ihrer Eingaben (Mitarbeiterzahl, Branche, Stunden, Stundenlohn).</p>
-    <div class="info">Die Berechnung findet <strong>ausschließlich lokal in Ihrem Browser</strong> statt. Ihre Eingaben werden nicht an unseren Server übertragen, nicht gespeichert und nicht ausgewertet. Es verlassen keine Daten Ihr Gerät.</div>
+    <!-- 9. Interaktive Demos -->
+    <section id="demos">
+    <h2>9. Interaktive Demos</h2>
+    <p>Auf unserer Website können Sie mehrere Beispielsysteme selbst bedienen, etwa Chatbot-Dialoge, einen Rechnungsdurchlauf, eine Telefon-Simulation und das Terminformular einer fiktiven Beispiel-Website. Alle Abläufe sind vorab festgelegte Simulationen.</p>
+    <div class="info">Diese Demos laufen <strong>ausschließlich lokal in Ihrem Browser</strong>. Es ist kein KI-Modell aktiv. Ihre Eingaben werden nicht an unseren Server übertragen, nicht gespeichert und nicht ausgewertet. Es verlassen keine Daten Ihr Gerät.</div>
     <p>Erst wenn Sie im Anschluss das Kontaktformular nutzen, gelten die Hinweise unter Abschnitt 5.</p>
     <p><strong>Rechtsgrundlage:</strong> Keine — es findet keine Datenverarbeitung durch uns statt.</p>
     </section>
@@ -159,7 +157,7 @@
     <section id="empfaenger">
     <h2>10. Empfänger &amp; Auftragsverarbeiter</h2>
     <p>Wir geben Ihre personenbezogenen Daten grundsätzlich nicht an Dritte weiter, es sei denn, dies ist zur Vertragserfüllung erforderlich oder Sie haben eingewilligt. Folgende Dienstleister verarbeiten in unserem Auftrag Daten (Auftragsverarbeitung gem. Art. 28 DSGVO):</p>
-    <table>
+    <div class="tabelle"><table>
     <thead><tr><th>Dienstleister</th><th>Zweck</th><th>Serverstandort</th><th>AVV</th></tr></thead>
     <tbody>
     <tr>
@@ -187,7 +185,7 @@
     <td>Nein (eigener Verantwortlicher)</td>
     </tr>
     </tbody>
-    </table>
+    </table></div>
     <p>Eine Übermittlung personenbezogener Daten in Drittländer (außerhalb der EU/des EWR) kann bei den Diensten OpenAI und Telegram nicht ausgeschlossen werden. Bei OpenAI ist eine Übermittlung in die USA möglich, bei Telegram an Konzerngesellschaften außerhalb des EWR; beide stützen sich nach eigenen Angaben auf die Standardvertragsklauseln der EU-Kommission. Beim Hosting, bei n8n, der Datenbank und beim E-Mail-Versand (Hetzner, Zoho EU) findet keine Übermittlung in Drittländer statt.</p>
     </section>
     <!-- 10. Rechte -->
@@ -230,16 +228,17 @@
   5:X
 a:X
 a:C
-0:{"buildId":"4rHptdxbsYQtqOPRJ7qko","data":[{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"wrap legal","children":[["$","header",null,{"className":"legal-head","children":[["$","p",null,{"className":"label","children":"Rechtliches"}],["$","h1",null,{"className":"h1","children":"Datenschutzerklärung"}],["$","p",null,{"className":"lead","dangerouslySetInnerHTML":{"__html":"Wie NEXRAI personenbezogene Daten erhebt, verarbeitet und schützt."}}]]}],["$","div",null,{"className":"legal-body","dangerouslySetInnerHTML":{"__html":"$2"}}]]}],null,"$L3"]}],"isPartial":"$@4","staleTime":"$5","varyParams":null},{"rsc":"$L6","isPartial":"$@7","staleTime":"$5","varyParams":null},{"rsc":"$L8","isPartial":"$@9","staleTime":"$5","varyParams":"$a"}],"isUpgradeableISRFallback":false,"a":"$@b","rootVaryParams":null,"needsRuntimeRequest":"$@c"}
-d:I[97367,["/_next/static/chunks/1bc5ra7pxtoxa.js"],"OutletBoundary"]
+0:{"buildId":"IdmCFyOo-OHGPz-ACVQVS","data":[{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"band border-t-0","children":["$","div",null,{"className":"shell","children":[["$","header",null,{"className":"max-w-3xl border-b border-line pb-10","children":[["$","span",null,{"className":"eyebrow","children":"Rechtliches"}],["$","h1",null,{"className":"mt-4 hyphens-auto break-words text-[clamp(2rem,5vw,3rem)]","children":"Datenschutzerklärung"}],["$","p",null,{"className":"mt-4 text-[1.0625rem] text-ink-2","children":"Wie NEXRAI personenbezogene Daten erhebt, verarbeitet und schützt."}]]}],["$","div",null,{"className":"prose-legal mt-12 max-w-3xl","dangerouslySetInnerHTML":{"__html":"$2"}}]]}]}],null,"$L3"]}],"isPartial":"$@4","staleTime":"$5","varyParams":null},{"rsc":"$L6","isPartial":"$@7","staleTime":"$5","varyParams":null},{"rsc":"$L8","isPartial":"$@9","staleTime":"$5","varyParams":"$a"}],"isUpgradeableISRFallback":false,"a":"$@b","rootVaryParams":null,"needsRuntimeRequest":"$@c"}
+d:I[97367,["/_next/static/chunks/1xocls3l763k2.js"],"OutletBoundary"]
 e:"$Sreact.suspense"
-10:I[97367,["/_next/static/chunks/1bc5ra7pxtoxa.js"],"ViewportBoundary"]
-11:I[97367,["/_next/static/chunks/1bc5ra7pxtoxa.js"],"MetadataBoundary"]
-12:I[39756,["/_next/static/chunks/1bc5ra7pxtoxa.js"],"default"]
-13:I[37457,["/_next/static/chunks/1bc5ra7pxtoxa.js"],"default"]
+10:I[97367,["/_next/static/chunks/1xocls3l763k2.js"],"ViewportBoundary"]
+11:I[97367,["/_next/static/chunks/1xocls3l763k2.js"],"MetadataBoundary"]
+12:I[27201,["/_next/static/chunks/1xocls3l763k2.js"],"IconMark"]
+13:I[39756,["/_next/static/chunks/1xocls3l763k2.js"],"default"]
+14:I[37457,["/_next/static/chunks/1xocls3l763k2.js"],"default"]
 3:["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]
-6:["$","$1","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#07090B","media":"(prefers-color-scheme: dark)"}],["$","meta","3",{"name":"theme-color","content":"#F4F6F7","media":"(prefers-color-scheme: light)"}]]}],["$","div",null,{"hidden":true,"children":["$","$L11",null,{"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Datenschutzerklärung | NEXRAI"}],["$","meta","1",{"name":"description","content":"NEXRAI · Datenschutzerklärung"}],["$","meta","2",{"name":"robots","content":"noindex, follow"}],["$","link","3",{"rel":"canonical","href":"https://nexrai.de/datenschutz"}],["$","meta","4",{"property":"og:title","content":"Datenschutzerklärung"}],["$","meta","5",{"property":"og:description","content":"NEXRAI · Datenschutzerklärung"}],["$","meta","6",{"property":"og:url","content":"https://nexrai.de/datenschutz"}],["$","meta","7",{"property":"og:site_name","content":"NEXRAI"}],["$","meta","8",{"property":"og:locale","content":"de_DE"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Datenschutzerklärung"}],["$","meta","12",{"name":"twitter:description","content":"NEXRAI · Datenschutzerklärung"}]]}]}]}],null]}]
-8:["$","$1","c",{"children":[null,["$","$L12",null,{"parallelRouterKey":"children","template":["$","$L13",null,{}]}]]}]
+6:["$","$1","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#e9e8f8"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","div",null,{"hidden":true,"children":["$","$L11",null,{"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Datenschutzerklärung | NEXRAI"}],["$","meta","1",{"name":"description","content":"Wie NEXRAI personenbezogene Daten verarbeitet: Hosting, Kontaktaufnahme, eingesetzte Dienste und Ihre Rechte nach DSGVO."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"canonical","href":"https://nexrai.de/datenschutz"}],["$","meta","4",{"property":"og:title","content":"Datenschutzerklärung"}],["$","meta","5",{"property":"og:description","content":"Wie NEXRAI personenbezogene Daten verarbeitet: Hosting, Kontaktaufnahme, eingesetzte Dienste und Ihre Rechte nach DSGVO."}],["$","meta","6",{"property":"og:url","content":"https://nexrai.de/datenschutz"}],["$","meta","7",{"property":"og:site_name","content":"NEXRAI"}],["$","meta","8",{"property":"og:locale","content":"de_DE"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Datenschutzerklärung"}],["$","meta","12",{"name":"twitter:description","content":"Wie NEXRAI personenbezogene Daten verarbeitet: Hosting, Kontaktaufnahme, eingesetzte Dienste und Ihre Rechte nach DSGVO."}],["$","link","13",{"rel":"icon","href":"/icon.svg?icon.0iqlruhqk0-0w.svg","sizes":"any","type":"image/svg+xml"}],["$","$L12","14",{}]]}]}]}],null]}]
+8:["$","$1","c",{"children":[null,["$","$L13",null,{"parallelRouterKey":"children","template":["$","$L14",null,{}]}]]}]
 c:true
 f:null
 5:300

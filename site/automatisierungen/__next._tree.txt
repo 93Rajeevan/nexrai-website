@@ -1,5 +1,2 @@
-:HL["/_next/static/chunks/0m4frps-vd4_c.css","style"]
-:HL["/fonts/inter-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/fonts/instrumentserif-latin-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/media/automation-invoice/automation-invoice-invoice-v02.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"automatisierungen","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"4rHptdxbsYQtqOPRJ7qko"}
+:HL["/_next/static/chunks/3m9446a0jlpr8.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"automatisierungen","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"IdmCFyOo-OHGPz-ACVQVS"}
