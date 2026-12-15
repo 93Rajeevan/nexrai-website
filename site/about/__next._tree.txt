@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/1esdhxomp6427.css","style"]
+:HL["/_next/static/chunks/2agkp74q3vpkq.css","style"]
 :HL["/img/raji.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"about","h":64,"c":"$Q2"}]]
-0:{"b":"bfaZ2alBZeWgXR7v9pxJb","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"L18AM2eGwfqpqET42XaFF","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
